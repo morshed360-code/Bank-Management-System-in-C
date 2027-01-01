@@ -62,7 +62,7 @@ BANK MANAGEMENT SYSTEM
 Enter your choice:
 ```
 
----
+
 
 ## 🎯 Learning Outcomes
 
@@ -73,8 +73,8 @@ This project demonstrates core C programming concepts:
 - Deleting records from binary files via temporary file handling (`remove`, `rename`)
 - Input validation and buffer handling
 
----
 
+```
 ## 👤 Author
 
 - **Morshed** (`@morshed360-code`)
