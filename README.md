@@ -74,7 +74,7 @@ This project demonstrates core C programming concepts:
 - Input validation and buffer handling
 
 
-```
+
 ## 👤 Author
 
 - **Morshed** (`@morshed360-code`)
