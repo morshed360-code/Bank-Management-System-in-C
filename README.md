@@ -50,9 +50,7 @@ gcc main.c -o bank_app
 ## 📸 Main Menu Preview
 
 ```text
-=====================================
-      BANK MANAGEMENT SYSTEM         
-=====================================
+BANK MANAGEMENT SYSTEM         
 1. Create New Account
 2. View All Accounts
 3. Search Account / Check Balance
@@ -60,7 +58,7 @@ gcc main.c -o bank_app
 5. Withdraw Money
 6. Delete Account
 7. Exit
--------------------------------------
+
 Enter your choice:
 ```
 
